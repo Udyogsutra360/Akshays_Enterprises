@@ -1,4 +1,4 @@
-(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+﻿(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 addEventListener('load',()=>setTimeout(()=>$('#loader').classList.add('off'),600));
 /* header, progress, active link */
 const hd=$('header'),pg=$('#prog'),links=$$('nav a');
@@ -24,6 +24,10 @@ const st=()=>{n+=t/50;if(n>=t){el.textContent=t+sf}else{el.textContent=Math.floo
 $$('[data-n]').forEach(el=>co.observe(el));
 /* 3D tilt */
 if(matchMedia('(hover:hover)').matches)$$('.card').forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateX(${-y*7}deg) rotateY(${x*7}deg) translateY(-6px)`};c.onmouseleave=()=>c.style.transform=''});
+/* Responsive home page sliders */
+const initCardSlider=(trackSelector,buttonSelector)=>{const track=$(trackSelector);if(!track)return;const cards=[...track.children],buttons=$$(buttonSelector);let index=0;const perView=()=>innerWidth<=600?1:innerWidth<=900?2:3;const update=()=>{const visible=perView(),gap=parseFloat(getComputedStyle(track).gap)||0,max=Math.max(0,cards.length-visible);index=Math.min(index,max);track.style.transform=`translateX(-${index*(cards[0].getBoundingClientRect().width+gap)}px)`;buttons.forEach(b=>b.disabled=index===0&&b.dataset.step==='-1'||index>=max&&b.dataset.step==='1')};buttons.forEach(b=>b.addEventListener('click',()=>{index=Math.max(0,Math.min(cards.length-perView(),index+Number(b.dataset.step)));update()}));addEventListener('resize',update,{passive:true});update()};
+initCardSlider('.product-slider-track','.product-carousel-arrow');
+initCardSlider('.service-slider-track','.service-slider-controls .carousel-arrow');
 /* project filter */
 $$('.chip').forEach(b=>b.onclick=()=>{$$('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;$$('.pj').forEach(p=>p.parentElement.style.display=(f==='all'||p.dataset.t.includes(f))?'':'none')});
 /* lightbox */const lb=$('#lb');if(lb){$$('.zoom').forEach(z=>z.onclick=e=>{e.preventDefault();lb.querySelector('img').src=z.querySelector('img').src;lb.classList.add('on')});lb.onclick=()=>lb.classList.remove('on')}
@@ -41,8 +45,11 @@ bub.forEach(b=>{b.y-=b.s;b.x+=Math.sin(t*2+b.p)*.4;if(b.y<-10){b.y=H+10;b.x=Math
 rip=rip.filter(r=>r.a>.01);rip.forEach(r=>{r.r+=3;r.a*=.96;[0,18,36].forEach(o=>{if(r.r>o){c.beginPath();c.arc(r.x,r.y,r.r-o,0,7);c.strokeStyle=`rgba(160,235,255,${r.a})`;c.lineWidth=2;c.stroke()}})});
 if(!red)requestAnimationFrame(draw)})();
 }
+/* Email enquiry opens the visitor's configured email app with form details. */
+const emailButton=$('#email-enquiry'),emailForm=$('#cf');if(emailButton&&emailForm)emailButton.addEventListener('click',()=>{if(!emailForm.reportValidity())return;const fd=new FormData(emailForm),subject=String(fd.get('subj')||'Website Enquiry - Akshay Enterprises').trim(),body=[`Name: ${fd.get('name')||''}`,`Company: ${fd.get('company')||''}`,`Mobile: ${fd.get('mobile')||''}`,`Email: ${fd.get('email')||''}`,`Requirement: ${fd.get('req')||''}`,`Capacity/Quantity: ${fd.get('cap')||''}`,`Location: ${fd.get('loc')||''}`,`Message: ${fd.get('msg')||''}`].join('\n');location.href=`mailto:akshayenterprises.mumbai@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`});
 /* form -> WhatsApp (sanitised, encoded) */
 const cf=$('#cf');if(cf)cf.onsubmit=e=>{e.preventDefault();const fd=new FormData(cf),g=n=>String(fd.get(n)||'').replace(/[\u0000-\u001f\u007f<>]/g,' ').trim().slice(0,300);
 const m=['Enquiry from website','Name: '+g('name'),'Subject: '+g('subj'),'Company: '+g('company'),'Mobile: '+g('mobile'),'Email: '+g('email'),'Requirement: '+g('req'),'Capacity/Qty: '+g('cap'),'Location: '+g('loc'),'Message: '+g('msg')].join('\n');
 window.open('https://wa.me/919892776989?text='+encodeURIComponent(m),'_blank','noopener,noreferrer');$('#ok').hidden=false};
 })();
+
