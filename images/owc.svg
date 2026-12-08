@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Organic waste composting machine illustration">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3d66"/><stop offset="1" stop-color="#14a3a8"/></linearGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2fafc"/><stop offset="1" stop-color="#a9cbd8"/></linearGradient>
+<linearGradient id="lf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9af08a"/><stop offset="1" stop-color="#2f9e4f"/></linearGradient>
+<linearGradient id="so" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a35"/><stop offset="1" stop-color="#4a2c17"/></linearGradient>
+<radialGradient id="gl" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#4ec3e0"/><stop offset="1" stop-color="#0b3d66"/></radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g fill="#fff" opacity=".12"><circle cx="90" cy="90" r="46"/><circle cx="700" cy="120" r="70"/><circle cx="640" cy="420" r="36"/><circle cx="130" cy="400" r="26"/></g>
+<g fill="none" stroke="#fff" opacity=".25" stroke-width="2"><circle cx="110" cy="200" r="12"/><circle cx="690" cy="260" r="16"/><circle cx="560" cy="60" r="9"/></g>
+<ellipse cx="400" cy="450" rx="330" ry="34" fill="#052a47" opacity=".55"/>
+<rect x="318" y="388" width="22" height="48" rx="6" fill="#6b8fa0"/><rect x="460" y="388" width="22" height="48" rx="6" fill="#6b8fa0"/>
+<path d="M262 112h276l-44 86H306z" fill="#d6ebf2"/><rect x="250" y="98" width="300" height="20" rx="10" fill="#9cc3d2"/>
+<rect x="240" y="196" width="320" height="196" rx="30" fill="url(#bd)"/>
+<rect x="240" y="196" width="320" height="22" rx="11" fill="#8fb7c7" opacity=".55"/>
+<circle cx="400" cy="300" r="64" fill="#9cc3d2"/><circle cx="400" cy="300" r="54" fill="url(#gl)"/>
+<path d="M352 322q30-38 96 0v8a54 54 0 0 1-96 0z" fill="url(#so)"/>
+<path d="M400 316c-6-22 4-36 22-42 2 20-6 34-22 42z" fill="url(#lf)"/><path d="M400 316c-2-16-14-24-28-24 0 14 10 24 28 24z" fill="#5fcf70"/>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M330 262a78 78 0 0 1 60-52"/><path d="M470 338a78 78 0 0 1-60 52"/></g>
+<path d="M386 200l18 10-18 10z" fill="#fff"/><path d="M414 400l-18-10 18-10z" fill="#fff"/>
+<g><rect x="264" y="222" width="60" height="14" rx="7" fill="#2f9e4f"/><circle cx="496" cy="229" r="7" fill="#f47216"/><circle cx="518" cy="229" r="7" fill="#2f9e4f"/></g>
+<rect x="556" y="344" width="74" height="26" rx="13" fill="#9cc3d2"/>
+<path d="M600 440q10-70 70-84t74 84z" fill="url(#so)"/>
+<g fill="#6b3f1f" opacity=".7"><circle cx="650" cy="410" r="5"/><circle cx="690" cy="420" r="4"/><circle cx="672" cy="388" r="4"/><circle cx="716" cy="430" r="5"/></g>
+<path d="M676 362c-4-24 6-40 26-46 2 22-8 38-26 46z" fill="url(#lf)"/><path d="M676 362c-2-18-16-26-32-26 0 16 12 26 32 26z" fill="#5fcf70"/>
+<g transform="rotate(-24 330 62)"><path d="M330 30c24 4 38 22 30 50-26-4-40-22-30-50z" fill="url(#lf)"/></g>
+<g transform="rotate(20 410 40)"><path d="M410 8c24 4 38 22 30 50-26-4-40-22-30-50z" fill="#c7e86a"/></g>
+<circle cx="480" cy="72" r="17" fill="#ef5a3c"/><path d="M480 56q4-12 14-14" stroke="#2f9e4f" stroke-width="4" fill="none" stroke-linecap="round"/>
+<g transform="rotate(-8 372 92)"><rect x="352" y="80" width="40" height="22" rx="10" fill="#f4b740"/></g>
+</svg>
