@@ -160,6 +160,9 @@ nav a.act {
   background: #ffffff1f;
   color: #fff;
 }
+.mt_mar{
+  margin-top: 20px;
+}
 .btn {
   display: inline-flex;
   align-items: center;
@@ -1953,9 +1956,6 @@ html {
   top: 62%;
   left: -2%;
   animation-delay: 2s;
-}
-.mt_mar{
-  margin-top: 20px;
 }
 @media (max-width: 1000px) {
   html {
