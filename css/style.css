@@ -1954,6 +1954,9 @@ html {
   left: -2%;
   animation-delay: 2s;
 }
+.mt_mar{
+  margin-top: 20px;
+}
 @media (max-width: 1000px) {
   html {
     font-size: 92%;
