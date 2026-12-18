@@ -1,0 +1,86 @@
+{
+  "valves": {
+    "title": "Ball valve in household.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ball_valve_in_household.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Ball_valve_in_household.jpg/1280px-Ball_valve_in_household.jpg",
+    "width": 1280,
+    "height": 1707,
+    "path": "images/products/valves.webp",
+    "author": "NVgt156",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "EXIF orientation applied, resized downward and converted to WebP. No upscaling or AI editing."
+  },
+  "bearings": {
+    "title": "Ball bearing.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ball_bearing.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ball_bearing.jpg",
+    "width": 1109,
+    "height": 1083,
+    "path": "images/products/bearings.webp",
+    "author": "Solaris2006",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "EXIF orientation applied, resized downward and converted to WebP. No upscaling or AI editing."
+  },
+  "meter": {
+    "title": "Rotameter.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotameter.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Rotameter.jpg",
+    "width": 1704,
+    "height": 2272,
+    "path": "images/products/meter.webp",
+    "author": "SmokeySteve",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "EXIF orientation applied, resized downward and converted to WebP. No upscaling or AI editing."
+  },
+  "controls": {
+    "title": "Grant Village water treatment plant control panel (53087124258).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Grant_Village_water_treatment_plant_control_panel_%2853087124258%29.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Grant_Village_water_treatment_plant_control_panel_%2853087124258%29.jpg/1920px-Grant_Village_water_treatment_plant_control_panel_%2853087124258%29.jpg",
+    "width": 1920,
+    "height": 1281,
+    "path": "images/products/controls.webp",
+    "author": "NPS / Jacob W. Frank",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "changes": "EXIF orientation applied, resized downward and converted to WebP. No upscaling or AI editing."
+  },
+  "piping": {
+    "title": "T\u00e9s de plomberie.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:T%C3%A9s_de_plomberie.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/T%C3%A9s_de_plomberie.jpg",
+    "width": 1920,
+    "height": 1440,
+    "path": "images/products/piping.webp",
+    "author": "Mini.fb",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "EXIF orientation applied, resized downward and converted to WebP. No upscaling or AI editing."
+  },
+  "dosing": {
+    "title": "Pompe doseuse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Pompe_doseuse.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Pompe_doseuse.jpg",
+    "width": 1200,
+    "height": 798,
+    "path": "images/products/dosing.webp",
+    "author": "Pompe doseuse",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "EXIF orientation applied, resized downward and converted to WebP. No upscaling or AI editing."
+  },
+  "media": {
+    "title": "Activated Carbon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Activated_Carbon.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Activated_Carbon.jpg",
+    "width": 1920,
+    "height": 1381,
+    "path": "images/products/media.webp",
+    "author": "Ravedave",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "changes": "EXIF orientation applied, resized downward and converted to WebP. No upscaling or AI editing."
+  }
+}

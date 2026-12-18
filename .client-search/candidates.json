@@ -1,0 +1,17 @@
+{
+  "ahura": [],
+  "gurukrupa": [
+    "https://gurukrupagroup.com/images/logo.png",
+    "https://gurukrupagroup.com/images/logo@2x.png"
+  ],
+  "nisarg": "HTTPSConnectionPool(host='nisarggreens.in', port=443): Max retries exc",
+  "icc": [
+    "https://bombayrealty.in/assets/images/logos/logo-primary.svg"
+  ],
+  "mist": [],
+  "db-realty": [],
+  "sd-corp": [
+    "https://www.sdcorp.in/_next/image?url=%2Fapi%2Fmedia%2Fimages%2Fsd-logo.png&w=3840&q=75"
+  ],
+  "ahuja": []
+}

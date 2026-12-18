@@ -24,6 +24,15 @@ const st=()=>{n+=t/50;if(n>=t){el.textContent=t+sf}else{el.textContent=Math.floo
 $$('[data-n]').forEach(el=>co.observe(el));
 /* 3D tilt */
 if(matchMedia('(hover:hover)').matches)$$('.card').forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateX(${-y*7}deg) rotateY(${x*7}deg) translateY(-6px)`};c.onmouseleave=()=>c.style.transform=''});
+/* Client logos loop right to left; arrows move one logo in either direction. */
+$$('[data-client-slider]').forEach(slider=>{
+const track=slider.querySelector('.client-logo-track'),viewport=slider.querySelector('.client-logo-window'),group=track.querySelector('.client-logo-group');
+slider.querySelectorAll('[data-client-step]').forEach(arrow=>arrow.addEventListener('click',()=>{
+const step=Number(arrow.dataset.clientStep),card=group.querySelector('.client-brand'),distance=card.getBoundingClientRect().width+(parseFloat(getComputedStyle(group).gap)||0),animation=track.getAnimations()[0];
+if(animation){const duration=Number(animation.effect.getTiming().duration),shift=distance/group.getBoundingClientRect().width*duration;animation.currentTime=(((animation.currentTime||0)+step*shift)%duration+duration)%duration;}
+else viewport.scrollBy({left:step*distance,behavior:'instant'});
+}));
+});
 /* Responsive home page sliders */
 const initCardSlider=(trackSelector,buttonSelector)=>{const track=$(trackSelector);if(!track)return;const cards=[...track.children],buttons=$$(buttonSelector);let index=0;const perView=()=>innerWidth<=600?1:innerWidth<=900?2:3;const update=()=>{const visible=perView(),gap=parseFloat(getComputedStyle(track).gap)||0,max=Math.max(0,cards.length-visible);index=Math.min(index,max);track.style.transform=`translateX(-${index*(cards[0].getBoundingClientRect().width+gap)}px)`;buttons.forEach(b=>b.disabled=index===0&&b.dataset.step==='-1'||index>=max&&b.dataset.step==='1')};buttons.forEach(b=>b.addEventListener('click',()=>{index=Math.max(0,Math.min(cards.length-perView(),index+Number(b.dataset.step)));update()}));addEventListener('resize',update,{passive:true});update()};
 initCardSlider('.product-slider-track','.product-carousel-arrow');

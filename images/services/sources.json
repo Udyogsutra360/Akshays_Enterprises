@@ -1,0 +1,86 @@
+{
+  "stp": {
+    "title": "Activated sludge sewage treatment plant aeration tank.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Activated_sludge_sewage_treatment_plant_aeration_tank.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Activated_sludge_sewage_treatment_plant_aeration_tank.png",
+    "description": "Sewage treatment aeration tank",
+    "author": "Marcos von Sperling",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1540,
+    "height": 1155,
+    "changes": "Resized and converted to WebP; displayed with layout cropping. No AI generation or editing."
+  },
+  "etp": {
+    "title": "Secondary clarifier.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Secondary_clarifier.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Secondary_clarifier.jpg/1920px-Secondary_clarifier.jpg",
+    "description": "Wastewater clarification tank",
+    "author": "Annabel",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1920,
+    "height": 1440,
+    "changes": "Resized and converted to WebP; displayed with layout cropping. No AI generation or editing."
+  },
+  "wtp": {
+    "title": "Old Faithful water treatment facility (2) (54520944802).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Faithful_water_treatment_facility_%282%29_%2854520944802%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Old_Faithful_water_treatment_facility_%282%29_%2854520944802%29.jpg/1920px-Old_Faithful_water_treatment_facility_%282%29_%2854520944802%29.jpg",
+    "description": "Water treatment facility",
+    "author": "NPS / Jacob W. Frank",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 1920,
+    "height": 1280,
+    "changes": "Resized and converted to WebP; displayed with layout cropping. No AI generation or editing."
+  },
+  "ro": {
+    "title": "Reverse Osmosis System.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Reverse_Osmosis_System.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Reverse_Osmosis_System.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+    "description": "Reverse osmosis equipment",
+    "author": "Mas mufti",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 1920,
+    "height": 1440,
+    "changes": "Resized and converted to WebP; displayed with layout cropping. No AI generation or editing."
+  },
+  "softener": {
+    "title": "Water softener.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Water_softener.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Water_softener.jpg/1280px-Water_softener.jpg",
+    "description": "Water softener vessel and connected piping",
+    "author": "????????",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "width": 1280,
+    "height": 1707,
+    "changes": "Resized and converted to WebP; displayed with layout cropping. No AI generation or editing."
+  },
+  "owc": {
+    "title": "Composting system.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Composting_system.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Composting_system.jpg/1920px-Composting_system.jpg",
+    "description": "Tunnel composting facility",
+    "author": "OlyaPolskaya",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "width": 1920,
+    "height": 2560,
+    "changes": "Resized and converted to WebP; displayed with layout cropping. No AI generation or editing."
+  },
+  "revamping": {
+    "title": "Cleaning a filter of the water treatment plant (50135272327).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cleaning_a_filter_of_the_water_treatment_plant_%2850135272327%29.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Cleaning_a_filter_of_the_water_treatment_plant_%2850135272327%29.jpg/1280px-Cleaning_a_filter_of_the_water_treatment_plant_%2850135272327%29.jpg",
+    "description": "Water treatment filter maintenance",
+    "author": "NPS / Jacob W. Frank",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "width": 1280,
+    "height": 853,
+    "changes": "Resized and converted to WebP; displayed with layout cropping. No AI generation or editing."
+  }
+}

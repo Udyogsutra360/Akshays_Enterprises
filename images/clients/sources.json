@@ -1,0 +1,154 @@
+{
+  "ikea": {
+    "name": "IKEA",
+    "source": "https://www.ikea.com/global/assets/logos/brand/ikea.svg",
+    "page": "https://www.ikea.com/",
+    "path": "images/clients/ikea.svg"
+  },
+  "wipro": {
+    "name": "Wipro",
+    "source": "https://www.wipro.com/content/dam/wipro/social-icons/wipro_new_logo.svg",
+    "page": "https://www.wipro.com/",
+    "path": "images/clients/wipro.svg"
+  },
+  "lt": {
+    "name": "Larsen & Toubro",
+    "source": "https://2025prodstorageaccount-eqdyc8g8hpccdfez.a02.azurefd.net/ltprod/media/d44ph50r/lt.svg",
+    "page": "https://www.larsentoubro.com/",
+    "path": "images/clients/lt.svg"
+  },
+  "jet-airways": {
+    "name": "Jet Airways",
+    "source": "https://www.jetairways.com/information/Images/jetairways-web-logo.png",
+    "page": "https://www.jetairways.com/",
+    "path": "images/clients/jet-airways.png"
+  },
+  "capitaland": {
+    "name": "CapitaLand",
+    "source": "https://www.capitaland.com/content/dam/capitaland-sites/international/about-capitaland/global-navigation/1200px-CapitaLand_Logo.png",
+    "page": "https://www.capitaland.com/en.html",
+    "path": "images/clients/capitaland.png"
+  },
+  "lodha": {
+    "name": "Lodha",
+    "source": "https://www.lodhagroup.com/themes/lodhanew/images/home/Lodha-90-Grey-Logo.svg",
+    "page": "https://www.lodhagroup.com/",
+    "path": "images/clients/lodha.svg"
+  },
+  "icici": {
+    "name": "ICICI Bank",
+    "source": "https://www.icici.bank.in/content/dam/icicibank-revamp/images/footer-images/icici-footer-logo.svg",
+    "page": "https://www.icici.bank.in/",
+    "path": "images/clients/icici-hd.svg"
+  },
+  "spml": {
+    "name": "SPML Infra",
+    "source": "https://www.spml.co.in/images/logo/spml.webp",
+    "page": "https://www.spml.co.in/",
+    "path": "images/clients/spml.webp"
+  },
+  "bridge": {
+    "name": "Bridge Data Centres",
+    "source": "https://www.bridgedatacentres.com/wp-content/uploads/2026/06/BDC-Logo.webp",
+    "page": "https://www.bridgedatacentres.com/",
+    "path": "images/clients/bridge.webp"
+  },
+  "rvnl": {
+    "name": "Rail Vikas Nigam",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/RvnlLOGO.png",
+    "page": "https://commons.wikimedia.org/wiki/File:RvnlLOGO.png",
+    "path": "images/clients/rvnl.png",
+    "author": "Ambarmishra.rvnl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "poddar": {
+    "name": "Poddar Housing",
+    "source": "https://www.sqmtrs.com/developers/21409.jpg",
+    "page": "https://www.sqmtrs.com/developer/21409-Poddar-Housing",
+    "path": "images/clients/poddar.jpg"
+  },
+  "crystal": {
+    "name": "Crystal Group (Crystal Armus)",
+    "source": "https://crystalgroup.live/wp-content/uploads/2024/04/CRYSTAL-logo-png.png",
+    "page": "https://crystalgroup.live/portfolio/item/crystal-armus-2/",
+    "path": "images/clients/crystal.png"
+  },
+  "ht-media": {
+    "name": "HT Media",
+    "source": "https://www.htmedia.in/wp-content/themes/htmedia/images/HT-Media-logo-white-sm.svg",
+    "path": "images/clients/ht-media-hd.svg"
+  },
+  "jll": {
+    "name": "JLL",
+    "source": "https://www.jll.com/en-in",
+    "path": "images/clients/jll-hd.svg"
+  },
+  "belmac": {
+    "name": "Belmac",
+    "source": "https://belmac.in/images/projects/belmac-riverside/logo.png",
+    "path": "images/clients/belmac.png"
+  },
+  "anj": {
+    "name": "ANJ",
+    "source": "https://anj.co.in/logos/brand.png",
+    "path": "images/clients/anj.png"
+  },
+  "arihant": {
+    "name": "Arihant Superstructures",
+    "source": "https://www.asl.net.in/assets/img/Arihant%20Website%20-%20AOT/main-logo.webp",
+    "path": "images/clients/arihant.webp"
+  },
+  "abbott": {
+    "name": "Abbott",
+    "source": "https://www.nutritionnews.abbott/content/dam/an/newsroom/us/en/images/assetlibrary/logo/Abbott%20Logo%20horizontal.jpg",
+    "path": "images/clients/abbott.jpg"
+  },
+  "somaiya": {
+    "name": "Somaiya Vidyavihar",
+    "source": "https://pbs.twimg.com/profile_images/586412264527245313/SDs3tK-U_400x400.png",
+    "page": "https://x.com/SomaiyaTrust",
+    "path": "images/clients/somaiya-vidyavihar.png"
+  },
+  "r-city-hd": {
+    "source": "https://www.rcity.in/images/logo.png",
+    "path": "images/clients/r-city-hd.png"
+  },
+  "asian-paints-hd": {
+    "source": "https://www.asianpaints.com/media_1fa1a29527916289b610272199df9684825703031.avif?width=1600&format=png&optimize=high",
+    "path": "images/clients/asian-paints-hd.png"
+  },
+  "acc-hd": {
+    "source": "https://www.acclimited.com/-/media/Project/ACC-Limited/Common/icons/ACC-Footer-1.ashx",
+    "path": "images/clients/acc-hd.png"
+  },
+  "ocs-hd": {
+    "source": "https://ucarecdn.com/88dfa498-5054-4892-bd3d-c5d582c83b0b/",
+    "path": "images/clients/ocs-hd.svg"
+  },
+  "lt-power": {
+    "name": "L&T Power",
+    "source": "AE Client list..pdf, embedded logo image 62",
+    "path": "images/clients/client-62.png"
+  },
+  "gurukrupa": {
+    "name": "Gurukrupa",
+    "source": "https://gurukrupagroup.com/images/logo@2x.png",
+    "path": "images/clients/gurukrupa.png"
+  },
+  "icc": {
+    "name": "Island City Center",
+    "source": "https://bombayrealty.in/assets/images/logos/logo-primary.svg",
+    "path": "images/clients/icc.svg"
+  },
+  "sd-corp": {
+    "name": "SD Corp",
+    "source": "https://www.sdcorp.in/api/media/images/sd-logo.png",
+    "path": "images/clients/sd-corp.png"
+  },
+  "geecee": {
+    "name": "GeeCee Ventures",
+    "source": "https://www.geeceeventures.com/src/images/logo-colored.svg",
+    "path": "images/clients/geecee.svg"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "stp": {
+    "file": "sewage-water-treatment-plant-1754617.jpg",
+    "source": "https://img1.exportersindia.com/product_images/bc-full/dir_38/1137511/sewage-water-treatment-plant-1754617.jpg",
+    "width": 800,
+    "height": 491,
+    "path": "images/listings/stp.webp",
+    "listing": "https://www.exportersindia.com/akshaytraders/product-and-services.htm",
+    "changes": "Converted to WebP without upscaling. Displayed within native dimensions."
+  },
+  "etp": {
+    "file": "effluent-water-treatment-plant-1754601.jpg",
+    "source": "https://img1.exportersindia.com/product_images/bc-full/dir_38/1137511/effluent-water-treatment-plant-1754601.jpg",
+    "width": 487,
+    "height": 375,
+    "path": "images/listings/etp.webp",
+    "listing": "https://www.exportersindia.com/akshaytraders/product-and-services.htm",
+    "changes": "Converted to WebP without upscaling. Displayed within native dimensions."
+  },
+  "ro": {
+    "file": "im-4-official-ro-plant.jpg",
+    "source": "https://5.imimg.com/data5/LX/IG/MY-2/official-ro-plant-1000x1000.jpg",
+    "listing": "https://www.indiamart.com/akshay-briquettes/profile.html",
+    "width": 500,
+    "height": 500,
+    "path": "images/listings/ro.webp",
+    "changes": "Converted to WebP without upscaling. Displayed within native dimensions."
+  },
+  "softener": {
+    "file": "im-7-softener.jpg",
+    "source": "https://5.imimg.com/data5/DJ/IU/MY-2/softener-1000x1000.jpg",
+    "listing": "https://www.indiamart.com/akshay-briquettes/profile.html",
+    "width": 500,
+    "height": 500,
+    "path": "images/listings/softener.webp",
+    "changes": "Converted to WebP without upscaling. Displayed within native dimensions."
+  },
+  "pumps": {
+    "file": "im-2-wastewater-and-clear-water-pump.jpg",
+    "source": "https://5.imimg.com/data5/US/YI/MY-2/wastewater-and-clear-water-pump-1000x1000.jpg",
+    "listing": "https://www.indiamart.com/akshay-briquettes/profile.html",
+    "width": 500,
+    "height": 500,
+    "path": "images/listings/pumps.webp",
+    "changes": "Converted to WebP without upscaling. Displayed within native dimensions."
+  },
+  "aeration": {
+    "file": "im-3-air-diffusers.jpg",
+    "source": "https://5.imimg.com/data5/FE/RM/MY-2/air-diffusers-1000x1000.jpg",
+    "listing": "https://www.indiamart.com/akshay-briquettes/profile.html",
+    "width": 500,
+    "height": 500,
+    "path": "images/listings/aeration.webp",
+    "changes": "Converted to WebP without upscaling. Displayed within native dimensions."
+  },
+  "chemicals": {
+    "file": "alum-powder-1754625.jpg",
+    "source": "https://img1.exportersindia.com/product_images/bc-full/dir_38/1137511/alum-powder-1754625.jpg",
+    "width": 625,
+    "height": 369,
+    "path": "images/listings/chemicals.webp",
+    "listing": "https://www.exportersindia.com/akshaytraders/product-and-services.htm",
+    "changes": "Converted to WebP without upscaling. Displayed within native dimensions."
+  }
+}
