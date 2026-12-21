@@ -150,5 +150,59 @@
     "name": "GeeCee Ventures",
     "source": "https://www.geeceeventures.com/src/images/logo-colored.svg",
     "path": "images/clients/geecee.svg"
+  },
+  "nisarg-greens": {
+    "name": "Nisarg Greens, Ambernath",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/nisarg-greens.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "ahuja-prasadam": {
+    "name": "Prasadam by Ahuja",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/ahuja-prasadam.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "ekdanta-developers": {
+    "name": "Ekdanta Developers",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/ekdanta-developers.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "luv-kush-enterprises": {
+    "name": "LUV–KUSH Enterprises",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/luv-kush-enterprises.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "orchid-suburbia": {
+    "name": "Orchid Suburbia, Kandivali",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/orchid-suburbia.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "jhunjhunwala-hospital": {
+    "name": "Jhunjhunwala Hospital",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/jhunjhunwala-hospital.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "ahura-aqua-treat": {
+    "name": "Ahura Aqua Treat, Silvassa",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/ahura-aqua-treat.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "vivarea": {
+    "name": "VIVERA CHS Ltd., Mahalaxmi, Mumbai",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/vivarea.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
+  },
+  "orchid-enclave": {
+    "name": "Orchid Enclave, Bombay Central",
+    "source": "Logo image supplied by user",
+    "path": "images/clients/orchid-enclave.png",
+    "processing": "Built-in imagegen background extraction; preserve supplied emblem, lettering, colors and proportions; transparent PNG optimized to at most 200 KB."
   }
 }

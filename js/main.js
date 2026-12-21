@@ -24,14 +24,50 @@ const st=()=>{n+=t/50;if(n>=t){el.textContent=t+sf}else{el.textContent=Math.floo
 $$('[data-n]').forEach(el=>co.observe(el));
 /* 3D tilt */
 if(matchMedia('(hover:hover)').matches)$$('.card').forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateX(${-y*7}deg) rotateY(${x*7}deg) translateY(-6px)`};c.onmouseleave=()=>c.style.transform=''});
-/* Client logos loop right to left; arrows move one logo in either direction. */
+/* Continuous logo loop; arrows and hover settle on complete responsive pages. */
 $$('[data-client-slider]').forEach(slider=>{
-const track=slider.querySelector('.client-logo-track'),viewport=slider.querySelector('.client-logo-window'),group=track.querySelector('.client-logo-group');
+const track=slider.querySelector('.client-logo-track'),viewport=slider.querySelector('.client-logo-window'),groups=[...track.querySelectorAll('.client-logo-group')],originals=[...groups[0].children].map(card=>card.cloneNode(true)),reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let offset=0,pageWidth=0,loopWidth=0,frame=null,lastTime=0,tween=null,hovered=false,focused=false;
+const wrap=value=>loopWidth?((value%loopWidth)+loopWidth)%loopWidth:0;
+const render=()=>{track.style.transform=`translateX(-${offset}px)`};
+const tick=time=>{
+frame=null;
+const elapsed=lastTime?Math.min(time-lastTime,64):0;lastTime=time;
+if(tween){
+if(tween.start===null)tween.start=time;
+const progress=Math.min(1,(time-tween.start)/650),eased=progress<.5?4*progress**3:1-(-2*progress+2)**3/2;
+offset=tween.from+(tween.to-tween.from)*eased;
+if(progress===1){offset=wrap(tween.to);tween=null}
+}else if(!hovered&&!focused&&!reduced.matches&&!document.hidden){offset=wrap(offset+elapsed*.032)}
+render();
+if(tween||(!hovered&&!focused&&!reduced.matches))frame=requestAnimationFrame(tick);
+};
+const start=()=>{if(frame===null){lastTime=0;frame=requestAnimationFrame(tick)}};
+const slideTo=target=>{
+if(reduced.matches){offset=wrap(target);tween=null;render();return}
+if(target<0){offset+=loopWidth;target+=loopWidth}
+tween={from:offset,to:target,start:null};start();
+};
+const align=()=>slideTo(Math.round(offset/pageWidth)*pageWidth);
+const layout=()=>{
+if(frame!==null)cancelAnimationFrame(frame);frame=null;tween=null;
+const oldPage=pageWidth?Math.round(offset/pageWidth):0,columns=Number(getComputedStyle(slider).getPropertyValue('--client-columns'))||5,gap=parseFloat(getComputedStyle(groups[0]).columnGap)||0,cardWidth=(viewport.clientWidth-gap*(columns-1))/columns;
+slider.style.setProperty('--client-card-width',`${cardWidth}px`);
+groups.forEach(group=>group.replaceChildren(...originals.map(card=>card.cloneNode(true))));
+pageWidth=columns*(cardWidth+gap);loopWidth=Math.ceil(originals.length/2)*(cardWidth+gap);offset=wrap(oldPage*pageWidth);render();start();
+};
+/* Keep autoplay paused over both the logo viewport and its arrow controls. */
+slider.addEventListener('mouseenter',()=>{hovered=true;align()});
+slider.addEventListener('mouseleave',()=>{hovered=false;start()});
+viewport.addEventListener('focusin',()=>{focused=true;align()});
+viewport.addEventListener('focusout',()=>{focused=false;start()});
 slider.querySelectorAll('[data-client-step]').forEach(arrow=>arrow.addEventListener('click',()=>{
-const step=Number(arrow.dataset.clientStep),card=group.querySelector('.client-brand'),distance=card.getBoundingClientRect().width+(parseFloat(getComputedStyle(group).gap)||0),animation=track.getAnimations()[0];
-if(animation){const duration=Number(animation.effect.getTiming().duration),shift=distance/group.getBoundingClientRect().width*duration;animation.currentTime=(((animation.currentTime||0)+step*shift)%duration+duration)%duration;}
-else viewport.scrollBy({left:step*distance,behavior:'instant'});
+const step=Number(arrow.dataset.clientStep),origin=tween?tween.to:Math.round(offset/pageWidth)*pageWidth;
+slideTo(origin+step*pageWidth);
 }));
+new ResizeObserver(layout).observe(viewport);
+reduced.addEventListener('change',layout);
+layout();
 });
 /* Responsive home page sliders */
 const initCardSlider=(trackSelector,buttonSelector)=>{const track=$(trackSelector);if(!track)return;const cards=[...track.children],buttons=$$(buttonSelector);let index=0;const perView=()=>innerWidth<=600?1:innerWidth<=900?2:3;const update=()=>{const visible=perView(),gap=parseFloat(getComputedStyle(track).gap)||0,max=Math.max(0,cards.length-visible);index=Math.min(index,max);track.style.transform=`translateX(-${index*(cards[0].getBoundingClientRect().width+gap)}px)`;buttons.forEach(b=>b.disabled=index===0&&b.dataset.step==='-1'||index>=max&&b.dataset.step==='1')};buttons.forEach(b=>b.addEventListener('click',()=>{index=Math.max(0,Math.min(cards.length-perView(),index+Number(b.dataset.step)));update()}));addEventListener('resize',update,{passive:true});update()};

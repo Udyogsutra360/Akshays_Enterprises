@@ -1,215 +1,236 @@
 {
-  "source": "AE Client list..pdf",
+  "source": "Client list supplied by user, in exact numbered order",
   "entries": [
     {
-      "pdfEntry": 1,
-      "company": "IKEA",
-      "logo": "images/clients/ikea.svg"
+      "number": 1,
+      "company": "IKEA, Navi Mumbai",
+      "logo": "images/clients/ikea.svg",
+      "logoSource": "https://www.ikea.com/"
     },
     {
-      "pdfEntry": 2,
-      "company": "Bridge Data Centres",
-      "logo": "images/clients/bridge.webp"
+      "number": 2,
+      "company": "Bridge Data Center, Digha",
+      "logo": "images/clients/bridge.webp",
+      "logoSource": "https://www.bridgedatacentres.com/"
     },
     {
-      "pdfEntry": 3,
-      "company": "Belmac",
-      "logo": "images/clients/belmac.png"
+      "number": 3,
+      "company": "Belmac Riverside, Panvel",
+      "logo": "images/clients/belmac.png",
+      "logoSource": "https://belmac.in/images/projects/belmac-riverside/logo.png"
     },
     {
-      "pdfEntry": 4,
-      "company": "Jet Airways",
-      "logo": "images/clients/jet-airways.png"
+      "number": 4,
+      "company": "Jet Airways, Santacruz",
+      "logo": "images/clients/jet-airways.png",
+      "logoSource": "https://www.jetairways.com/"
     },
     {
-      "pdfEntry": 5,
+      "number": 5,
       "company": "CapitaLand",
-      "logo": "images/clients/capitaland.png"
+      "logo": "images/clients/capitaland.png",
+      "logoSource": "https://www.capitaland.com/en.html"
     },
     {
-      "pdfEntry": 6,
-      "company": "Poddar Housing",
-      "logo": "images/clients/poddar.jpg"
+      "number": 6,
+      "company": "Poddar Housing, Badlapur",
+      "logo": "images/clients/poddar.jpg",
+      "logoSource": "https://www.sqmtrs.com/developer/21409-Poddar-Housing"
     },
     {
-      "pdfEntry": 7,
-      "company": "Vivera CHS",
+      "number": 7,
+      "company": "VIVERA CHS Ltd., Mahalaxmi, Mumbai",
+      "logo": "images/clients/vivarea.png",
+      "logoSource": "Logo image supplied by user"
+    },
+    {
+      "number": 8,
+      "company": "Matrix Juinagar – Building No. 1",
       "logo": null
     },
     {
-      "pdfEntry": 8,
-      "company": "Matrix",
+      "number": 9,
+      "company": "Matrix Integrated Facilities",
       "logo": null
     },
     {
-      "pdfEntry": 9,
-      "company": "Ahura Aqua Treat",
-      "logo": null
+      "number": 10,
+      "company": "Ahura Aqua Treat, Silvassa",
+      "logo": "images/clients/ahura-aqua-treat.png",
+      "logoSource": "Logo image supplied by user"
     },
     {
-      "pdfEntry": 10,
-      "company": "ANJ",
-      "logo": "images/clients/anj.png"
+      "number": 11,
+      "company": "ANJ’s Project, Wada",
+      "logo": "images/clients/anj.png",
+      "logoSource": "https://anj.co.in/logos/brand.png"
     },
     {
-      "pdfEntry": 11,
-      "company": "Crystal Group",
-      "logo": "images/clients/crystal.png"
+      "number": 12,
+      "company": "Crystal Armus, Chembur",
+      "logo": "images/clients/crystal.png",
+      "logoSource": "https://crystalgroup.live/portfolio/item/crystal-armus-2/"
     },
     {
-      "pdfEntry": 12,
+      "number": 13,
       "company": "Jhunjhunwala Hospital",
+      "logo": "images/clients/jhunjhunwala-hospital.png",
+      "logoSource": "Logo image supplied by user"
+    },
+    {
+      "number": 14,
+      "company": "H T Media",
+      "logo": "images/clients/ht-media-hd.svg",
+      "logoSource": "https://www.htmedia.in/wp-content/themes/htmedia/images/HT-Media-logo-white-sm.svg"
+    },
+    {
+      "number": 15,
+      "company": "Marina Enclave, Gurukrupa Developers",
+      "logo": "images/clients/gurukrupa.png",
+      "logoSource": "https://gurukrupagroup.com/images/logo@2x.png"
+    },
+    {
+      "number": 16,
+      "company": "SPLENDOR CHS Ltd.",
       "logo": null
     },
     {
-      "pdfEntry": 13,
-      "company": "HT Media",
-      "logo": "images/clients/ht-media-hd.svg"
+      "number": 17,
+      "company": "WIPRO, Airoli",
+      "logo": "images/clients/wipro.svg",
+      "logoSource": "https://www.wipro.com/"
     },
     {
-      "pdfEntry": 14,
-      "company": "Gurukrupa Developers",
-      "logo": "images/clients/gurukrupa.png"
+      "number": 18,
+      "company": "Lodha Pallava, Dombivali",
+      "logo": "images/clients/lodha.svg",
+      "logoSource": "https://www.lodhagroup.com/"
     },
     {
-      "pdfEntry": 15,
-      "company": "Splendor CHS",
-      "logo": null
+      "number": 19,
+      "company": "L&T, Powai",
+      "logo": "images/clients/lt.svg",
+      "logoSource": "https://www.larsentoubro.com/"
     },
     {
-      "pdfEntry": 16,
-      "company": "Wipro",
-      "logo": "images/clients/wipro.svg"
+      "number": 20,
+      "company": "Nisarg Greens, Ambernath",
+      "logo": "images/clients/nisarg-greens.png",
+      "logoSource": "Logo image supplied by user"
     },
     {
-      "pdfEntry": 17,
-      "company": "Lodha",
-      "logo": "images/clients/lodha.svg"
+      "number": 21,
+      "company": "Orchid Suburbia, Kandivali",
+      "logo": "images/clients/orchid-suburbia.png",
+      "logoSource": "Logo image supplied by user"
     },
     {
-      "pdfEntry": 18,
-      "company": "Larsen & Toubro",
-      "logo": "images/clients/lt.svg"
+      "number": 22,
+      "company": "Lodha Shreeniwasan Tower, Lower Parel",
+      "logo": "images/clients/lodha.svg",
+      "logoSource": "https://www.lodhagroup.com/"
     },
     {
-      "pdfEntry": 19,
-      "company": "Nisarg Greens",
-      "logo": null
+      "number": 23,
+      "company": "Orchid Enclave, Bombay Central",
+      "logo": "images/clients/orchid-enclave.png",
+      "logoSource": "Logo image supplied by user"
     },
     {
-      "pdfEntry": 20,
-      "company": "Orchid Suburbia",
-      "logo": null
+      "number": 24,
+      "company": "Somaiya College, Vidyavihar",
+      "logo": "images/clients/somaiya-vidyavihar.png",
+      "logoSource": "https://x.com/SomaiyaTrust"
     },
     {
-      "pdfEntry": 21,
-      "company": "Gurukrupa Developers",
-      "logo": "images/clients/gurukrupa.png"
+      "number": 25,
+      "company": "ICC Towers, Dadar",
+      "logo": "images/clients/icc.svg",
+      "logoSource": "https://bombayrealty.in/assets/images/logos/logo-primary.svg"
     },
     {
-      "pdfEntry": 22,
-      "company": "Lodha",
-      "logo": "images/clients/lodha.svg"
+      "number": 26,
+      "company": "Lodha Pallava Khoni",
+      "logo": "images/clients/lodha.svg",
+      "logoSource": "https://www.lodhagroup.com/"
     },
     {
-      "pdfEntry": 23,
-      "company": "Orchid Enclave",
-      "logo": null
+      "number": 27,
+      "company": "Abbott Healthcare, Andheri",
+      "logo": "images/clients/abbott.jpg",
+      "logoSource": "https://www.nutritionnews.abbott/content/dam/an/newsroom/us/en/images/assetlibrary/logo/Abbott%20Logo%20horizontal.jpg"
     },
     {
-      "pdfEntry": 24,
-      "company": "Somaiya Vidyavihar",
-      "logo": "images/clients/somaiya-vidyavihar.png"
+      "number": 28,
+      "company": "One India Bulls Center",
+      "logo": "images/clients/client-70.png",
+      "logoSource": "AE Client list..pdf, embedded logo"
     },
     {
-      "pdfEntry": 25,
-      "company": "ICC Towers",
-      "logo": "images/clients/icc.svg"
+      "number": 29,
+      "company": "R Mall, Thane",
+      "logo": "images/clients/client-63.png",
+      "logoSource": "AE Client list..pdf, embedded logo"
     },
     {
-      "pdfEntry": 26,
-      "company": "Lodha",
-      "logo": "images/clients/lodha.svg"
+      "number": 30,
+      "company": "Prasadam by Ahuja",
+      "logo": "images/clients/ahuja-prasadam.png",
+      "logoSource": "Logo image supplied by user"
     },
     {
-      "pdfEntry": 27,
-      "company": "Abbott",
-      "logo": "images/clients/abbott.jpg"
+      "number": 31,
+      "company": "Arihant Arham",
+      "logo": "images/clients/arihant.webp",
+      "logoSource": "https://www.asl.net.in/assets/img/Arihant%20Website%20-%20AOT/main-logo.webp"
     },
     {
-      "pdfEntry": 28,
-      "company": "Indiabulls",
-      "logo": "images/clients/client-70.png"
-    },
-    {
-      "pdfEntry": 29,
-      "company": "R Mall",
-      "logo": "images/clients/client-63.png"
-    },
-    {
-      "pdfEntry": 30,
-      "company": "Splendor CHS",
-      "logo": null
-    },
-    {
-      "pdfEntry": 31,
-      "company": "Ahuja",
-      "logo": null
-    },
-    {
-      "pdfEntry": 32,
-      "company": "Arihant Superstructures",
-      "logo": "images/clients/arihant.webp"
-    },
-    {
-      "pdfEntry": 33,
-      "company": "Gurukrupa Developers",
-      "logo": "images/clients/gurukrupa.png"
-    },
-    {
-      "pdfEntry": 34,
-      "company": "Somaiya Vidyavihar",
-      "logo": "images/clients/somaiya-vidyavihar.png"
-    },
-    {
-      "pdfEntry": 35,
+      "number": 32,
       "company": "Ekdanta Developers",
-      "logo": null
+      "logo": "images/clients/ekdanta-developers.png",
+      "logoSource": "Logo image supplied by user"
     },
     {
-      "pdfEntry": 36,
-      "company": "Luv-Kush Enterprises",
-      "logo": null
+      "number": 33,
+      "company": "LUV–KUSH Enterprises",
+      "logo": "images/clients/luv-kush-enterprises.png",
+      "logoSource": "Logo image supplied by user"
     },
     {
-      "pdfEntry": 37,
-      "company": "The Mist",
-      "logo": "images/clients/geecee.svg"
+      "number": 34,
+      "company": "The Mist, Karjat",
+      "logo": "images/clients/geecee.svg",
+      "logoSource": "https://www.geeceeventures.com/src/images/logo-colored.svg"
     },
     {
-      "pdfEntry": 38,
-      "company": "SPML Infra",
-      "logo": "images/clients/spml.webp"
+      "number": 35,
+      "company": "SPML Infra Limited",
+      "logo": "images/clients/spml.webp",
+      "logoSource": "https://www.spml.co.in/"
     },
     {
-      "pdfEntry": 39,
-      "company": "ICICI Bank",
-      "logo": "images/clients/icici-hd.svg"
+      "number": 36,
+      "company": "ICICI Bank Headquarters, Hyderabad",
+      "logo": "images/clients/icici-hd.svg",
+      "logoSource": "https://www.icici.bank.in/"
     },
     {
-      "pdfEntry": 40,
-      "company": "Rail Vikas Nigam",
-      "logo": "images/clients/rvnl.png"
+      "number": 37,
+      "company": "RVNL, Hyderabad",
+      "logo": "images/clients/rvnl.png",
+      "logoSource": "https://commons.wikimedia.org/wiki/File:RvnlLOGO.png"
     },
     {
-      "pdfEntry": 41,
-      "company": "Aristo Realty Developers",
-      "logo": "images/clients/client-53.png"
+      "number": 38,
+      "company": "Aristo Reality Developers",
+      "logo": "images/clients/client-53.png",
+      "logoSource": "AE Client list..pdf, embedded logo"
     },
     {
-      "pdfEntry": 42,
-      "company": "S D Samata Nagar Property",
-      "logo": "images/clients/sd-corp.png"
+      "number": 39,
+      "company": "S D Samata Nagar Property (Epsilon & Astron Tower)",
+      "logo": "images/clients/sd-corp.png",
+      "logoSource": "https://www.sdcorp.in/api/media/images/sd-logo.png"
     }
   ]
 }
